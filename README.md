@@ -18,18 +18,21 @@ Configure and test firewall rules to allow and block network traffic using UFW (
 ```bash
 sudo ufw status
 ```
+![](ufw_status.jpg)
 
 ### 2. Enable Firewall
 
 ```bash
 sudo ufw enable
 ```
+![](ufw_enable.jpeg)
 
 ### 3. View Existing Rules
 
 ```bash
 sudo ufw status numbered
 ```
+![](statusafterenable.jpg)
 
 ### 4. Block Telnet Port and allow SSH Port (23)
 
@@ -39,7 +42,7 @@ sudo ufw deny 23/tcp
 ```bash
 sudo ufw allow 22/tcp
 ```
-
+![](update_23_22.png)
 
 ### 6. Verify Rules
 
@@ -52,10 +55,11 @@ sudo ufw status numbered
 ```bash
 nc -zv localhost 23
 ```
+![](test_connection.jpg)
 
 ### 8. Remove Test Rule
 
 ```bash
 sudo ufw delete <rule_number>
 ```
-
+![](status_after_rule_del.jpeg)
