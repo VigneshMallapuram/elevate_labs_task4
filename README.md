@@ -18,7 +18,7 @@ Configure and test firewall rules to allow and block network traffic using UFW (
 ```bash
 sudo ufw status
 ```
-![](ufw_status.jpg)
+![](ufw_enable.jpeg)
 
 ### 2. Enable Firewall
 
@@ -32,7 +32,7 @@ sudo ufw enable
 ```bash
 sudo ufw status numbered
 ```
-![](statusafterenable.jpg)
+![](statusafterenable.jpeg)
 
 ### 4. Block Telnet Port and allow SSH Port (23)
 
@@ -55,7 +55,7 @@ sudo ufw status numbered
 ```bash
 nc -zv localhost 23
 ```
-![](test_connection.jpg)
+![](test_connection.jpeg)
 
 ### 8. Remove Test Rule
 
